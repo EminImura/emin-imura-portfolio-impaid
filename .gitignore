@@ -1,0 +1,11 @@
+# Local configuration (contains environment-specific credentials)
+includes/config.php
+
+# Runtime uploads (receipts, generated files)
+uploads/receipts/
+
+# Dev-only assets
+images/example/
+
+# Internal development notes
+progress md/
